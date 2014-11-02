@@ -25,6 +25,15 @@
 
 ## **技术能力**
 
+**熟悉HTML5和浏览器**
+* 1.开发一个基于HTML5 Canvas的GUI系统: https://github.com/drawapp8/cantk
+* 2.做过一个在线开发微站和HTML5 APP的IDE: http://www.drawapp8.com
+* 3.做过一个在线开发游戏的IDE: http://gamebuilder.duapp.com/
+* 4.为多个HTML5游戏引擎开发过UI库: https://github.com/drawapp8/
+* 5.写过几十个HTML5 APP，在Firefox OS App Day和三星Tizen App大赛中获过奖。
+* 6.山寨过十几个HTML5游戏。
+* 7.研究过Firefox和Webkit的代码。
+
 **熟悉编译原理：**
 * 1.写过INI文件解析器:http://blog.csdn.net/absurd/article/details/750084
 * 2.写过XML文件解析器:http://blog.csdn.net/absurd/article/details/1043513
@@ -39,10 +48,10 @@
 * 3.用node.js实现过一个智能家居的设备管理服务器。
  
 **熟悉linux内核：**
-* 1.写过几篇驱动代码分析的文章: http://blog.csdn.net/absurd/article/category/177437
-* 2.写过一些小驱动。
+* 1.写过一些小驱动。
+* 2.写过几篇驱动代码分析的文章: http://blog.csdn.net/absurd/article/category/177437
 * 3.写过一个基于Linux系统的源代码防泄漏系统。
-* 4.花过一些时间调试linux内核的文件系统。
+* 4.花过不少时间调试linux内核的文件系统。
 
 **熟悉GUI的内部实现：**
 * 1.深入研究过DirectFB/GTK+的实现,并写过大量文章: http://blog.csdn.net/absurd/article/category/177436
@@ -55,12 +64,6 @@
 * 1.写过大量关于软件设计的文章: http://blog.csdn.net/absurd/
 * 2.在团队担任架构师。
 
-**熟悉HTML5和JS**
-* 1.开发一个基于HTML5 Canvas的GUI系统: https://github.com/drawapp8/cantk
-* 2.开发过一个在线创建微站，HTML5 APP和游戏的IDE: http://gamebuilder.duapp.com/
-* 3.为多个HTML5游戏引擎开发过UI库: https://github.com/drawapp8/
-* 4.写过几十个HTML5 APP，在Firefox OS App Day和三星Tizen App大赛中获过奖。
-
 **擅长技术写作。**
 * 1.在《程序员》上发表过几篇文章。
 * 2.写过一本书《系统程序员成长计划》:http://product.china-pub.com/196523
@@ -68,7 +71,6 @@
 
 **其他能力**
 * 1.熟悉C/C++，写过不少开源代码.
-* 2.了解浏览器内部原理，花过半年时间研究Firefox: http://blog.csdn.net/absurd/article/category/280279
-* 3.有一点项目管理经验，带过20人的团队。
-* 4.对培养团队成员有一定经验，手把手带过几十个徒弟，他们在不同公司都获得较高的评价。
-* 5.有一点创业经验，前鼎智时代科技有限公司联合创始人。
+* 2.有一点项目管理经验，带过20人的团队。
+* 3.擅长人才培养，手把手带过几十个徒弟，他们在不同公司都获得较高的评价。
+* 4.有一定创业经验，前鼎智时代科技有限公司联合创始人。
