@@ -1,0 +1,16 @@
+* 1.install gclient
+```
+git clone https://github.com/cybertk/depot_tools.git
+svn co http://src.chromium.org/chrome/trunk/tools/depot_tools/
+export PATH=$PATH:/work/tools/depot_tools
+```
+
+* 2.
+```
+mkdir crosswalk-src
+cd crosswalk-src
+gclient config --name=src/xwalk git://github.com/crosswalk-project/crosswalk.git
+gclient sync
+
+https://crosswalk-project.org/contribute/building_crosswalk.html
+```
